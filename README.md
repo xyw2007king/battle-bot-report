@@ -86,3 +86,8 @@ node --test   # offline, fixture payloads shaped like the real API
 MIT. Not affiliated with battle.training; built with its public API and open
 data. Sponsored-work disclosure: this tool was created for a promotedby.ai
 campaign promoting battle.training.
+
+
+## More free resources
+
+- [Free AI Video Rules Checklist](https://taichuyouguang.itch.io/ai-video-rules) — a bilingual (Chinese/English) checklist for AI video creators using Google Flow, Veo, and Kling: 16:9 frame checks, character consistency, and a credit-saving generation order. Free download, no payment required.
